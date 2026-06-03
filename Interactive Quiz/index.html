@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="register">
+
+<div class="register-box">
+<h1 style="color:#001e4d;">Student Quiz Registration</h1>
+<div class="input-group">
+<label>Full Name</label>
+<input
+type="text"
+id="username"
+placeholder="Enter full name">
+</div>
+
+<div class="input-group">
+<label>Email</label>
+<input
+type="email"
+id="email"
+placeholder="example@gmail.com">
+</div>
+
+<div class="input-group">
+<label>College / School</label>
+<input
+type="text"
+id="college"
+placeholder="Enter institution">
+</div>
+
+<div class="input-group">
+<label>Branch</label>
+<input
+type="text"
+id="branch"
+placeholder="CSE / IT / ECE">
+</div>
+
+<div class="input-group">
+<label>Year</label>
+
+<select id="year">
+<option value="">Select Year</option>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+</select>
+</div>
+
+
+<button class="start-btn" onclick="registerUser()">
+Start Quiz →
+</button>
+</div>
+</div>
+
+</div>
+<div id="choice-screen">
+
+<h1>Choose Your Quiz Mode</h1>
+
+<div class="choice-container">
+
+<button
+class="choice-btn"
+onclick="playExistingQuiz()">
+Play Existing Quiz
+</button>
+
+<button
+class="choice-btn"
+onclick="createOwnQuiz()">
+Create Own Quiz
+</button>
+
+</div>
+
+</div>
+
+<div class="creator">
+
+<h2>Create Quiz Question</h2>
+
+<input type="text"
+id="new-question"
+placeholder="Enter question">
+
+<input type="text"
+id="option1"
+placeholder="Option 1">
+
+<input type="text"
+id="option2"
+placeholder="Option 2">
+
+<input type="text"
+id="option3"
+placeholder="Option 3">
+
+<input type="text"
+id="option4"
+placeholder="Option 4">
+
+<select id="correct">
+<option value="1">Option 1</option>
+<option value="2">Option 2</option>
+<option value="3">Option 3</option>
+<option value="4">Option 4</option>
+</select>
+
+<button onclick="addQuestion()">
+Add Question
+</button>
+<h3>Saved Questions</h3>
+
+<div id="question-list"></div>
+
+</div>
+
+<div class="app" style="display:none;">
+    <h1>Simple Quiz</h1>
+    <div class="quiz">
+        <h2 id="question">Question goes here</h2>
+        <div id = "answer-buttons">
+            <button class="btn">Answer 1</button>
+            <button class="btn">Answer 2</button>
+            <button class="btn">Answer 3</button>
+            <button class="btn">Answer 4</button>
+        </div>
+        <button id="next-btn">Next</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
